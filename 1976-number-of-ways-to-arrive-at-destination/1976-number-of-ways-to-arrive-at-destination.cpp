@@ -24,7 +24,7 @@ public:
             int city = pq.top().second;
             long long city_time = pq.top().first;
             pq.pop();
-            // if (city==n-1) break;
+            if (city==n-1) break;
             for (auto intersections: adj[city]){
                 int to_city = intersections.first;
                 int time_to_reach = intersections.second;
